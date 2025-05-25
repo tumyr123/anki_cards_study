@@ -21,7 +21,11 @@ def createModul(modulId):
     ''  # Название можно оставить пустым — Anki его не переопределит
   )
 
+  return new_model,partial_deck
+
 def addCard(new_model):
+
+  cards = list()
 
   # Добавим карточки к новой модели
   note1 = genanki.Note(
@@ -34,10 +38,15 @@ def addCard(new_model):
     fields=["To be, or not to be, that is the question.", "Shakespeare"]
   )
 
+  cards.append(note1)
+  cards.append(note2)
 
-def createFile(carts,deck):
-  deck.add_note(carts[1])
-  deck.add_note(carts[2])
+  return cards
+
+
+def createFile(cards,deck):
+  deck.add_note(cards[0])
+  deck.add_note(cards[1])
 
   # Сохраняем в файл
   genanki.Package(deck).write_to_file('new_model_only.apkg')
