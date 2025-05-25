@@ -5,7 +5,7 @@ def createModul(modulId):
 
   # Новый шаблон с новым model_id
   new_model = genanki.Model(
-    1122334455,
+    modulId,
     'New Model for Quotes',
     fields=[{'name': 'Quote'}, {'name': 'Author'}],
     templates=[{
