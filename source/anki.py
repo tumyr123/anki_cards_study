@@ -30,7 +30,9 @@ def addCard(new_model):
   # Добавим карточки к новой модели
   note1 = genanki.Note(
     model=new_model,
-    fields=["The only true wisdom is in knowing you know nothing.", "Socrates"]
+    fields=["The only true wisdom is in knowing you know nothing.<br><br>"
+            "sdsdsdsdsddsssdsd",
+            "Socrates"]
   )
 
   note2 = genanki.Note(
