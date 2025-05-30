@@ -21,7 +21,14 @@ def test():
     print(matrixData[2].translate)
 
 
-
+def test_class():
+    filename = "chatgpt.txt"
+    TestFile = File(filename)
+    TestFile.readFile()
+    TestFile.datafor_matrixData()
+    matrixData = TestFile.get_matrixData()
+    for i in matrixData:
+        print("{},{},{}".format(i.word,i.example,i.translate))
 
 
 
@@ -55,12 +62,15 @@ class File:
                     self.count += 1
                 ##print(line.rstrip())
         self.count /= 2
+    def datafor_matrixData(self):
+        for i in range(0, len(self.matrix) - 4, 5):
+            temp = dataclass()
+            temp.word =self.matrix[i + 1]
+            temp.example = self.matrix[i + 2]
+            temp.translate = self.matrix[i + 4]
+            self.matrixData.append(temp)
     def get_matrixData(self):
-
-        for i in range(len(self.matrix)-5):
-            pass
-
-
+        return self.matrixData
 
 
 
@@ -73,7 +83,7 @@ def convertData():
     print(matrix[0][1])
 
 if __name__ == "__main__":
-
-    test()
+    test_class()
+    # test()
     # convertData()
 
