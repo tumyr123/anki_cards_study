@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from glob import translate
+
 
 
 def test():
@@ -62,6 +62,7 @@ class File:
                     self.count += 1
                 ##print(line.rstrip())
         self.count /= 2
+
     def datafor_matrixData(self):
         for i in range(0, len(self.matrix) - 4, 5):
             temp = dataclass()
