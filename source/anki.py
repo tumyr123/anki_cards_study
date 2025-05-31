@@ -58,6 +58,21 @@ def createFile(cards,deck):
 class MyAnky:
   def __init__(self,modulId):
     self.modulId = modulId
+    self.cards = list()
+
+  def createFile(self):
+    genanki.Package(self.cards).write_to_file('new_model_only.apkg')
+
+  def addCard(self,word,example,translate):
+
+    wordExample = "{}<br>{}".format(word,example)
+    note = genanki.Note(
+      model=self.new_model,
+      fields=[wordExample,
+              translate]
+    )
+    print(note)
+    self.cards.append(note)
 
   def createModul(self):
     EXISTING_DECK_ID = 2059400110  # тот же deck_id, что и раньше
@@ -83,10 +98,12 @@ class MyAnky:
 
 
 
+
 def test_class():
   modulId = 1122334455
   TestAnki = MyAnky(modulId)
   TestAnki.createModul()
+  TestAnki.addCard("a","b","c")
 
 
 
