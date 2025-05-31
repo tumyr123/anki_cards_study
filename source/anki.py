@@ -52,3 +52,43 @@ def createFile(cards,deck):
 
   # Сохраняем в файл
   genanki.Package(deck).write_to_file('new_model_only.apkg')
+
+
+
+class MyAnky:
+  def __init__(self,modulId):
+    self.modulId = modulId
+
+  def createModul(self):
+    EXISTING_DECK_ID = 2059400110  # тот же deck_id, что и раньше
+
+    # Новый шаблон с новым model_id
+    self.new_model = genanki.Model(
+      self.modulId,
+      'New Model for Quotes',
+      fields=[{'name': 'Quote'}, {'name': 'Author'}],
+      templates=[{
+        'name': 'Quote Card',
+        'qfmt': '<i>{{Quote}}</i>',
+        'afmt': '<i>{{Quote}}</i><br><br><b>{{Author}}</b>',
+      }]
+    )
+
+    # Создаём новую "часть" существующей колоды
+    self.partial_deck = genanki.Deck(
+      EXISTING_DECK_ID,
+      ''  # Название можно оставить пустым — Anki его не переопределит
+    )
+
+
+
+
+def test_class():
+  modulId = 1122334455
+  TestAnki = MyAnky(modulId)
+  TestAnki.createModul()
+
+
+
+if __name__ == "__main__":
+  test_class()
