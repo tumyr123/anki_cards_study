@@ -67,7 +67,7 @@ class MyAnky:
 
   def addCard(self,word,example,translate):
 
-    wordExample = "{}<br>{}".format(word,example)
+    wordExample = "{}<br><br>{}".format(word,example)
     note = genanki.Note(
       model=self.new_model,
       fields=[wordExample,

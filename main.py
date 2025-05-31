@@ -1,4 +1,6 @@
-from source.anki import createModul,createFile,addCard
+
+
+from source.anki import createModul,createFile,addCard,MyAnky
 from source.fromChat import File
 
 modulId = 1122334455
@@ -10,12 +12,25 @@ data.readFile()
 data.datafor_matrixData()
 matrixData = data.get_matrixData()
 
-for i in matrixData:
-    pass
+MyModul = MyAnky(modulId)
+MyModul.createModul()
 
-newModul,newDeck = createModul(modulId)
-newCarts = addCard(newModul)
-newFile = createFile(newCarts,newDeck)
+
+
+for i in matrixData:
+    word = i.word
+    example = i.example
+    translate = i.translate
+    MyModul.addCard(word,example,translate)
+
+
+MyModul.createFile()
+
+
+#
+# newModul,newDeck = createModul(modulId)
+# newCarts = addCard(newModul)
+# newFile = createFile(newCarts,newDeck)
 
 
 
