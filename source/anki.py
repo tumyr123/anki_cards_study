@@ -61,7 +61,9 @@ class MyAnky:
     self.cards = list()
 
   def createFile(self):
-    genanki.Package(self.cards).write_to_file('new_model_only.apkg')
+    for i in range(self.cards):
+      self.partial_deck.add_note(i)
+    genanki.Package(self.partial_deck).write_to_file('new_model_only.apkg')
 
   def addCard(self,word,example,translate):
 
