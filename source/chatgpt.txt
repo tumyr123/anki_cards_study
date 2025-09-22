@@ -1,30 +1,30 @@
 **
-abhängen von + Dat
-Der Erfolg hängt von deiner Vorbereitung ab.
+ankommen mit + Dat
+Er kam mit einem großen Koffer am Bahnhof an.
 //
-Успех зависит от твоей подготовки.
+Он приехал на вокзал с большим чемоданом.
 **
-abhängen von + Dat
-Es hängt vom Wetter ab, ob wir grillen können.
+ankommen mit + Dat
+Sie ist mit einer Überraschung zur Party angekommen.
 //
-Это зависит от погоды, сможем ли мы устроить барбекю.
+Она пришла на вечеринку с сюрпризом.
 **
-abhängen von + Dat
-Alles hängt davon ab, wie viel Zeit wir haben.
+ankommen mit + Dat
+Der Lieferant ist mit den bestellten Waren angekommen.
 //
-Всё зависит от того, сколько у нас времени.
+Поставщик прибыл с заказанным товаром.
 **
-absprechen mit + Dat
-Ich habe meinen Urlaub mit meinem Chef abgesprochen.
+antworten auf + Akk
+Ich habe sofort auf deine E-Mail geantwortet.
 //
-Я согласовал свой отпуск с начальником.
+Я сразу ответил на твоё письмо.
 **
-absprechen mit + Dat
-Die Termine wurden mit allen Beteiligten abgesprochen.
+antworten auf + Akk
+Sie antwortet nie auf meine Fragen.
 //
-Сроки были согласованы со всеми участниками.
+Она никогда не отвечает на мои вопросы.
 **
-absprechen mit + Dat
-Du solltest das vorher mit deinen Eltern absprechen.
+antworten auf + Akk
+Wie hast du auf seinen Vorschlag geantwortet?
 //
-Тебе стоит это заранее согласовать с родителями.
+Как ты ответил на его предложение?
