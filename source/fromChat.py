@@ -25,7 +25,7 @@ def test_class():
     filename = "chatgpt.txt"
     TestFile = File(filename)
     TestFile.readFile()
-    TestFile.datafor_matrixData()
+    TestFile.datafor_matrixData_for3()
     matrixData = TestFile.get_matrixData()
     for i in matrixData:
         print("{},{},{}".format(i.word,i.example,i.translate))
@@ -63,13 +63,34 @@ class File:
                 ##print(line.rstrip())
         self.count /= 2
 
-    def datafor_matrixData(self):
+    def datafor_matrixData_for3(self):
+        #**
+        #abstimmen mit + Dat
+        #Ich habe den Zeitplan mit meinem Kollegen abgestimmt.
+        #//
+        #Я согласовал график со своим коллегой.
         for i in range(0, len(self.matrix) - 4, 5):
             temp = dataclass()
             temp.word =self.matrix[i + 1]
             temp.example = self.matrix[i + 2]
             temp.translate = self.matrix[i + 4]
             self.matrixData.append(temp)
+
+
+    def datafor_matrixData_for2(self):
+        #**
+        #Hola, ¿cómo estás?
+        #Привет, как дела?
+        #
+
+
+        for i in range(0, len(self.matrix) - 2, 3):
+            temp = dataclass()
+            temp.word = "nofing"
+            temp.example = self.matrix[i + 1]
+            temp.translate = self.matrix[i + 2]
+            self.matrixData.append(temp)
+
     def get_matrixData(self):
         return self.matrixData
 

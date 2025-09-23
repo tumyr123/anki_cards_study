@@ -1,0 +1,30 @@
+**
+Hola, ¿cómo estás?
+Привет, как дела?
+**
+¿Cómo te llamas?
+Как тебя зовут?
+**
+Me llamo Ana.
+Меня зовут Ана.
+**
+Mucho gusto.
+Приятно познакомиться.
+**
+¿De dónde eres?
+Откуда ты?
+**
+Soy de España.
+Я из Испании.
+**
+¿Cuántos años tienes?
+Сколько тебе лет?
+**
+Tengo veinte años.
+Мне двадцать лет.
+**
+¿Hablas español?
+Ты говоришь по-испански?
+**
+Sí, un poco.
+Да, немного.
