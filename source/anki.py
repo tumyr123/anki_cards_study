@@ -65,7 +65,7 @@ class MyAnky:
       self.partial_deck.add_note(i)
     genanki.Package(self.partial_deck).write_to_file('new_model_only.apkg')
 
-  def addCard(self,word,example,translate):
+  def addCard_for3(self,word,example,translate):
 
     wordExample = "{}<br><br>{}".format(word,example)
     note = genanki.Note(
@@ -75,6 +75,18 @@ class MyAnky:
     )
     print(note)
     self.cards.append(note)
+
+  def addCard_for2(self,word,example,translate):
+
+    wordExample = "{}<br><br>{}".format(word,example)
+    note = genanki.Note(
+      model=self.new_model,
+      fields=[wordExample,
+              translate]
+    )
+    print(note)
+    self.cards.append(note)
+
 
   def createModul(self):
     EXISTING_DECK_ID = 2059400110  # тот же deck_id, что и раньше
@@ -105,7 +117,7 @@ def test_class():
   modulId = 1122334455
   TestAnki = MyAnky(modulId)
   TestAnki.createModul()
-  TestAnki.addCard("a","b","c")
+  TestAnki.addCard_for3("a","b","c")
 
 
 
