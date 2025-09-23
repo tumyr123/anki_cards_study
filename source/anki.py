@@ -76,9 +76,10 @@ class MyAnky:
     print(note)
     self.cards.append(note)
 
-  def addCard_for2(self,word,example,translate):
+  def addCard_for2(self,example,translate):
 
-    wordExample = "{}<br><br>{}".format(word,example)
+    #wordExample = "{}<br><br>{}".format(word,example)
+    wordExample = example
     note = genanki.Note(
       model=self.new_model,
       fields=[wordExample,
@@ -119,7 +120,12 @@ def test_class():
   TestAnki.createModul()
   TestAnki.addCard_for3("a","b","c")
 
-
+def test_class_spanish():
+  modulId = 1122334455
+  TestAnki = MyAnky(modulId)
+  TestAnki.createModul()
+  TestAnki.addCard_for2("b","c")
 
 if __name__ == "__main__":
-  test_class()
+  #test_class()
+  test_class_spanish()
