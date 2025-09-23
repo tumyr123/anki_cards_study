@@ -100,7 +100,14 @@ class File:
 
 
 
-
+def test_class_spanish():
+    filename = "spanish.txt"
+    TestFile = File(filename)
+    TestFile.readFile()
+    TestFile.datafor_matrixData_for2()
+    matrixData = TestFile.get_matrixData()
+    for i in matrixData:
+        print("{},{}".format(i.example,i.translate))
 
 
 
@@ -111,7 +118,8 @@ def convertData():
     print(matrix[0][1])
 
 if __name__ == "__main__":
-    test_class()
+    #test_class()
+    test_class_spanish()
     # test()
     # convertData()
 
