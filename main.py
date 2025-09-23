@@ -24,10 +24,30 @@ def create_card_for3():
 
     MyModul.createFile()
 
+def create_card_for2():
+    modulId = 1122334455
+    sourceTXT = "source/spanish.txt"
+
+    data = File(sourceTXT)
+    data.readFile()
+    data.datafor_matrixData_for2()
+    matrixData = data.get_matrixData()
+
+    MyModul = MyAnky(modulId)
+    MyModul.createModul()
+
+    for i in matrixData:
+        word = i.word
+        example = i.example
+        translate = i.translate
+        MyModul.addCard_for2(example, translate)
+
+    MyModul.createFile()
 
 
-create_card_for3()
 
+#create_card_for3()
+create_card_for2()
 
 #
 # newModul,newDeck = createModul(modulId)
