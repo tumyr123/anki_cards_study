@@ -1,30 +1,30 @@
 **
-Hola, ¿cómo estás?
-Привет, как дела?
+I'm so tired.
+Я так устал.
 **
-¿Cómo te llamas?
-Как тебя зовут?
+I'm confused.
+Я запутался.
 **
-Me llamo Ana.
-Меня зовут Ана.
+I'm happy.
+Я счастлив.
 **
-Mucho gusto.
-Приятно познакомиться.
+I'm twenty three years old.
+Мне двадцать три года.
 **
-¿De dónde eres?
-Откуда ты?
+I'm hungry.
+Я голоден.
 **
-Soy de España.
-Я из Испании.
+I'm nervous.
+Я нервничаю.
 **
-¿Cuántos años tienes?
-Сколько тебе лет?
+I'm excited.
+Я взволнован.
 **
-Tengo veinte años.
-Мне двадцать лет.
+I'm leaving work.
+Я ухожу с работы.
 **
-¿Hablas español?
-Ты говоришь по-испански?
+I'm thirsty.
+Я хочу пить.
 **
-Sí, un poco.
-Да, немного.
+I'm from Seattle.
+Я из Сиэтла.

@@ -101,7 +101,19 @@ class MyAnky:
         'name': 'Quote Card',
         'qfmt': '<i>{{Quote}}</i>',
         'afmt': '<i>{{Quote}}</i><br><br><b>{{Author}}</b>',
-      }]
+      }],
+    css= """ .card {
+                   font-family: arial;
+                   font-size: 40px;
+                   text-align: center;
+                   color: black;
+                   background-color: white;
+                  }
+        """
+
+
+
+
     )
 
     # Создаём новую "часть" существующей колоды
