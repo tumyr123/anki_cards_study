@@ -1,3 +1,6 @@
+from glob import translate
+from tkinter.scrolledtext import example
+
 import genanki
 
 def createModul(modulId):
@@ -77,7 +80,12 @@ class MyAnky:
     self.cards.append(note)
 
 
+  def universal_add(self, matrixData,type):
 
+      if type == 2:
+        self.pool_add_for2(matrixData)
+      elif type == 3:
+        self.pool_add_for3(matrixData)
 
 
   def addCard_for2(self,example,translate):
@@ -92,7 +100,19 @@ class MyAnky:
     print(note)
     self.cards.append(note)
 
+  def pool_add_for2(self,matrixData):
+    for i in matrixData:
+      word = i.word
+      translate = i.translate
+      example = i.example
+      self.addCard_for2(example, translate)
 
+  def pool_add_for3(self,matrixData):
+    for i in matrixData:
+      word = i.word
+      translate = i.translate
+      example = i.example
+      self.addCard_for3(word,example,translate)
 
 
 
