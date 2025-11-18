@@ -1,30 +1,60 @@
 **
-ankommen mit + Dat
-Er kam mit einem großen Koffer am Bahnhof an.
+blow away (sth) / blow (sth) away
+The wind blew away the papers.
 //
-Он приехал на вокзал с большим чемоданом.
+Ветер сдул бумаги.
 **
-ankommen mit + Dat
-Sie ist mit einer Überraschung zur Party angekommen.
+blow away (sth) / blow (sth) away
+The storm blew the roof away.
 //
-Она пришла на вечеринку с сюрпризом.
+Шторм снес крышу.
 **
-ankommen mit + Dat
-Der Lieferant ist mit den bestellten Waren angekommen.
+blow away (sth) / blow (sth) away
+Her performance blew me away.
 //
-Поставщик прибыл с заказанным товаром.
+Её выступление поразило меня.
 **
-antworten auf + Akk
-Ich habe sofort auf deine E-Mail geantwortet.
+blow down (sth) / blow (sth) down
+The strong wind blew down the tree.
 //
-Я сразу ответил на твоё письмо.
+Сильный ветер повалил дерево.
 **
-antworten auf + Akk
-Sie antwortet nie auf meine Fragen.
+blow down (sth) / blow (sth) down
+The storm blew the fence down.
 //
-Она никогда не отвечает на мои вопросы.
+Шторм повалил забор.
 **
-antworten auf + Akk
-Wie hast du auf seinen Vorschlag geantwortet?
+blow down (sth) / blow (sth) down
+The wind blew down the sign.
 //
-Как ты ответил на его предложение?
+Ветер повалил знак.
+**
+blow out (sth) / blow (sth) out
+She blew out the candles.
+//
+Она задула свечи.
+**
+blow out (sth) / blow (sth) out
+The wind blew out the fire.
+//
+Ветер потушил огонь.
+**
+blow out (sth) / blow (sth) out
+He blew the match out quickly.
+//
+Он быстро задул спичку.
+**
+blow up (sth/sb) / blow (sth/sb) up
+They blew up the old building.
+//
+Они взорвали старое здание.
+**
+blow up (sth/sb) / blow (sth/sb) up
+The bomb blew the car up.
+//
+Бомба взорвала машину.
+**
+blow up (sth/sb) / blow (sth/sb) up
+The balloon blew up suddenly.
+//
+Воздушный шар внезапно взорвался.

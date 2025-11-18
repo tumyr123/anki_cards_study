@@ -44,10 +44,10 @@ def create_card_for2():
 
     MyModul.createFile()
 
+if __name__ == "__main__":
+    #create_card_for2()
+    create_card_for3()
 
-
-#create_card_for3()
-create_card_for2()
 
 #
 # newModul,newDeck = createModul(modulId)

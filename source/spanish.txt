@@ -1,30 +1,38 @@
 **
-I'm so tired.
-Я так устал.
+base sth on sth
+The movie is based on a true story.
+Фильм основан на реальной истории.
 **
-I'm confused.
-Я запутался.
+base sth on sth
+They based their decision on the results.
+Они основывали своё решение на результатах.
 **
-I'm happy.
-Я счастлив.
+base sth on sth
+My opinion is based on facts.
+Моё мнение основано на фактах.
+
 **
-I'm twenty three years old.
-Мне двадцать три года.
+believe in sth
+I believe in you.
+Я верю в тебя.
 **
-I'm hungry.
-Я голоден.
+believe in sth
+She believes in hard work.
+Она верит в упорный труд.
 **
-I'm nervous.
-Я нервничаю.
+believe in sth
+They believe in freedom.
+Они верят в свободу.
+
 **
-I'm excited.
-Я взволнован.
+belong to sth
+This book belongs to me.
+Эта книга принадлежит мне.
 **
-I'm leaving work.
-Я ухожу с работы.
+belong to sth
+The car belongs to my brother.
+Машина принадлежит моему брату.
 **
-I'm thirsty.
-Я хочу пить.
-**
-I'm from Seattle.
-Я из Сиэтла.
+belong to sth
+These keys belong to the hotel.
+Эти ключи принадлежат гостинице.

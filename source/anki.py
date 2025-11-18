@@ -89,6 +89,9 @@ class MyAnky:
     self.cards.append(note)
 
 
+
+
+
   def createModul(self):
     EXISTING_DECK_ID = 2059400110  # тот же deck_id, что и раньше
 
@@ -109,7 +112,7 @@ class MyAnky:
                    color: black;
                    background-color: white;
                   }
-        """
+          """
 
 
 
