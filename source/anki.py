@@ -76,6 +76,10 @@ class MyAnky:
     print(note)
     self.cards.append(note)
 
+
+
+
+
   def addCard_for2(self,example,translate):
 
     #wordExample = "{}<br><br>{}".format(word,example)

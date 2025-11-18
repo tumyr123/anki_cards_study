@@ -63,6 +63,7 @@ class File:
                     pass
                 elif line == "**\n":
                         self.count += 1
+                        self.matrix.append(line.rstrip())
                 else:
                     self.matrix.append(line.rstrip())
 
@@ -92,7 +93,7 @@ class File:
             type_count += 1
 
 
-        self.type_count = type_count-1
+        self.type_count = type_count
         print(self.type_count)
     def datafor_matrisx_universal(self):
         self.type_get()
@@ -129,6 +130,11 @@ class File:
 
     def get_matrixData(self):
         return self.matrixData
+
+    def get_matrix_original(self):
+        return self.matrix
+    def get_count(self):
+        print(self.count)
 
 
 
@@ -170,8 +176,20 @@ def convertData():
     matrix.append([])
     print(matrix[0][1])
 
-if __name__ == "__main__":
 
+def test_matixRead():
+    filename = "spanish.txt"
+    TestFile = File(filename)
+    TestFile.readFile()
+    matrix = TestFile.get_matrix_original()
+
+    TestFile.get_count()
+    for i in matrix:
+        print(i)
+
+if __name__ == "__main__":
+    test_type_universal()
+    # test_matixRead()
     #test_class()
    # test_class_spanish()
     # test()
