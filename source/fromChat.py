@@ -84,6 +84,10 @@ class File:
             temp.translate = self.matrix[i + 4]
             self.matrixData.append(temp)
 
+
+    def get_type(self):
+        return self.type_count
+
     def type_get(self):
         type_count = 0
         for i in range(len(self.matrix)):
@@ -94,7 +98,7 @@ class File:
 
 
         self.type_count = type_count
-        print(self.type_count)
+       # print(self.type_count)
     def datafor_matrisx_universal(self):
         self.type_get()
         if (self.type_count == 3):
@@ -181,8 +185,8 @@ def test_matixRead():
     filename = "spanish.txt"
     TestFile = File(filename)
     TestFile.readFile()
-    matrix = TestFile.get_matrix_original()
-
+    #matrix = TestFile.get_matrix_original()
+    matrix = TestFile.get_matrixData()
     TestFile.get_count()
     for i in matrix:
         print(i)

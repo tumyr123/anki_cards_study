@@ -84,6 +84,7 @@ class MyAnky:
 
       if type == 2:
         self.pool_add_for2(matrixData)
+
       elif type == 3:
         self.pool_add_for3(matrixData)
 
