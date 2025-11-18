@@ -54,16 +54,22 @@ class File:
         self.matrix = list() # здесь храним строки из chatgpt.txt в виде массива
         self.matrixData = list()  # здесь храним структуры в виде массива
         self.count = 0
+        self.type_count = 0
     def readFile(self):
         with open(self.filename, 'r', encoding='UTF-8') as file:
             while line := file.readline():
-                self.matrix.append(line.rstrip())
-                if line.rstrip() == "**":
-                    self.count += 1
+                if not line or line == "\n" or line == "\\\n" or line == "//\n":
+                    line = ""
+                    pass
+                else:
+                    self.matrix.append(line.rstrip())
+                    if line.rstrip() == "**":
+                        self.count += 1
+
                 ##print(line.rstrip())
         self.count /= 2
 
-    def datafor_matrixData_for3(self):
+    def datafor_matrixData_for3_old(self):
         #**
         #abstimmen mit + Dat
         #Ich habe den Zeitplan mit meinem Kollegen abgestimmt.
@@ -75,6 +81,35 @@ class File:
             temp.example = self.matrix[i + 2]
             temp.translate = self.matrix[i + 4]
             self.matrixData.append(temp)
+
+    def type_get(self):
+        type_count = 0
+        for i in range(len(self.matrix)):
+
+            if self.matrix[i+1] == "**":
+                break
+            type_count += 1
+
+
+        self.type_count = type_count-1
+        print(self.type_count)
+    def datafor_matrisx_universal(self):
+        self.type_get()
+        if (self.type_count == 3):
+            self.datafor_matrixData_for3()
+        elif (self.type_count == 2):
+            self.datafor_matrixData_for2()
+        else:
+            print("We have a trouble")
+
+    def datafor_matrixData_for3(self):
+        for i in range(0, len(self.matrix) - 3, 4):
+            temp = dataclass()
+            temp.word =self.matrix[i + 1]
+            temp.example = self.matrix[i + 2]
+            temp.translate = self.matrix[i + 3]
+            self.matrixData.append(temp)
+
 
 
     def datafor_matrixData_for2(self):
@@ -104,10 +139,20 @@ def test_class_spanish():
     filename = "spanish.txt"
     TestFile = File(filename)
     TestFile.readFile()
-    TestFile.datafor_matrixData_for2()
+    TestFile.datafor_matrixData_for3()
     matrixData = TestFile.get_matrixData()
     for i in matrixData:
         print("{},{}".format(i.example,i.translate))
+
+def test_type_count():
+    filename = "spanish.txt"
+    TestFile = File(filename)
+    TestFile.readFile()
+    TestFile.datafor_matrisx_universal()
+    matrixData = TestFile.get_matrixData()
+    for i in matrixData:
+        #print("{},{},{}".format(i.word,i.example,i.translate))
+        print(i.translate)
 
 
 
@@ -118,8 +163,9 @@ def convertData():
     print(matrix[0][1])
 
 if __name__ == "__main__":
+    test_type_count()
     #test_class()
-    test_class_spanish()
+   # test_class_spanish()
     # test()
     # convertData()
 
