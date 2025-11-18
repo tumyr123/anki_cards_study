@@ -61,13 +61,14 @@ class File:
                 if not line or line == "\n" or line == "\\\n" or line == "//\n":
                     line = ""
                     pass
+                elif line == "**\n":
+                        self.count += 1
                 else:
                     self.matrix.append(line.rstrip())
-                    if line.rstrip() == "**":
-                        self.count += 1
+
 
                 ##print(line.rstrip())
-        self.count /= 2
+        #self.count /= 2
 
     def datafor_matrixData_for3_old(self):
         #**
@@ -144,16 +145,23 @@ def test_class_spanish():
     for i in matrixData:
         print("{},{}".format(i.example,i.translate))
 
-def test_type_count():
+def test_type_universal():
     filename = "spanish.txt"
     TestFile = File(filename)
     TestFile.readFile()
     TestFile.datafor_matrisx_universal()
     matrixData = TestFile.get_matrixData()
     for i in matrixData:
-        #print("{},{},{}".format(i.word,i.example,i.translate))
-        print(i.translate)
+        print("{},{},{}".format(i.word,i.example,i.translate))
+        #print(i.translate)
 
+
+def test_writeMatrix():
+    filename = "spanish.txt"
+    TestFile = File(filename)
+    TestFile.readFile()
+    matrixData = TestFile.get_matrixData()
+    print(matrixData)
 
 
 def convertData():
@@ -163,7 +171,7 @@ def convertData():
     print(matrix[0][1])
 
 if __name__ == "__main__":
-    test_type_count()
+
     #test_class()
    # test_class_spanish()
     # test()
