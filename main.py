@@ -44,9 +44,28 @@ def create_card_for2():
 
     MyModul.createFile()
 
+
+def create_universal():
+    modulId = 1122334455
+    sourceTXT = "source/spanish.txt"
+
+    data = File(sourceTXT)
+    data.readFile()
+
+    MyModul = MyAnky(modulId)
+    MyModul.createModul()
+
+    matrixData = data.get_matrixData()
+    type = data.type_get()
+    MyModul.universal_add(matrixData,type)
+
+    MyModul.createFile()
+
 if __name__ == "__main__":
     #create_card_for2()
-    create_card_for3()
+   # create_card_for3()
+    create_universal()
+
 
 
 #
