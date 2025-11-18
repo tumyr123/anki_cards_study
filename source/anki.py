@@ -1,5 +1,5 @@
 from glob import translate
-from tkinter.scrolledtext import example
+#from tkinter.scrolledtext import example
 
 import genanki
 
