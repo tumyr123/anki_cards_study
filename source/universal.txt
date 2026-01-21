@@ -1,19 +1,60 @@
 **
-I think it's a good idea.
-Я думаю, это хорошая идея.
-
+sich entschuldigen bei + Dat für + Akk
+Ich entschuldige mich bei dir für die Verspätung.
+//
+Я извиняюсь перед тобой за опоздание.
 **
-Do you think he will come?
-Ты думаешь, он придёт?
-
+sich entschuldigen bei + Dat für + Akk
+Er hat sich bei seiner Lehrerin für den Fehler entschuldigt.
+//
+Он извинился перед своей учительницей за ошибку.
 **
-She thinks about you a lot.
-Она часто думает о тебе.
-
+sich entschuldigen bei + Dat für + Akk
+Wir möchten uns bei Ihnen für die Umstände entschuldigen.
+//
+Мы хотели бы извиниться перед вами за неудобства.
 **
-I didn't think it was true.
-Я не думал, что это правда.
-
+erfahren von + Dat
+Ich habe von dem Unfall erfahren.
+//
+Я узнал об аварии.
 **
-They are thinking of moving.
-Они думают о переезде.
+erfahren von + Dat
+Sie hat von der Prüfung gestern erfahren.
+//
+Она узнала о вчерашнем экзамене.
+**
+erfahren von + Dat
+Wir haben von deinem Plan erfahren.
+//
+Мы узнали о твоём плане.
+**
+sich erholen von + Dat
+Er erholt sich von der Krankheit.
+//
+Он восстанавливается после болезни.
+**
+sich erholen von + Dat
+Sie hat sich schnell von der Reise erholt.
+//
+Она быстро восстановилась после поездки.
+**
+sich erholen von + Dat
+Ich brauche Zeit, um mich von dem Stress zu erholen.
+//
+Мне нужно время, чтобы восстановиться после стресса.
+**
+sich erinnern an + Akk
+Ich erinnere mich an diesen Tag.
+//
+Я помню этот день.
+**
+sich erinnern an + Akk
+Er erinnert sich an seine Kindheit.
+//
+Он вспоминает своё детство.
+**
+sich erinnern an + Akk
+Wir erinnern uns an das Treffen.
+//
+Мы помним встречу.
